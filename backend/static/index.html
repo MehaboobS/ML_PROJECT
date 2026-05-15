@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Heart Predictor</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <h1>❤️ Heart Disease Predictor</h1>
+
+    <!-- Sliders -->
+    <label>Age: <span id="ageVal">50</span></label>
+    <input type="range" id="age" min="20" max="80" value="50">
+
+    <label>Cholesterol: <span id="cholVal">200</span></label>
+    <input type="range" id="chol" min="100" max="400" value="200">
+
+    <label>Blood Pressure: <span id="bpVal">120</span></label>
+    <input type="range" id="trestbps" min="80" max="200" value="120">
+
+    <label>Max Heart Rate: <span id="hrVal">150</span></label>
+    <input type="range" id="thalch" min="70" max="210" value="150">
+
+    <label>Oldpeak: <span id="oldpeakVal">1</span></label>
+    <input type="range" id="oldpeak" min="0" max="5" value="1">
+
+    <!-- Dropdowns -->
+    <select id="sex">
+        <option>Male</option>
+        <option>Female</option>
+    </select>
+
+    <select id="cp">
+        <option>Atypical</option>
+        <option>Typical</option>
+        <option>Non-anginal</option>
+    </select>
+
+    <select id="fbs">
+        <option>No</option>
+        <option>Yes</option>
+    </select>
+
+    <select id="restecg">
+        <option>Normal</option>
+        <option>Abnormal</option>
+    </select>
+
+    <select id="exang">
+        <option>No</option>
+        <option>Yes</option>
+    </select>
+
+    <select id="slope">
+        <option>Upsloping</option>
+        <option>Flat</option>
+    </select>
+
+    <select id="ca">
+        <option>0</option>
+        <option>1</option>
+        <option>2</option>
+        <option>3</option>
+    </select>
+
+    <select id="thal">
+        <option>Normal</option>
+        <option>Reversible</option>
+    </select>
+
+    <button onclick="predict()">Predict</button>
+
+    <h2 id="result"></h2>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
